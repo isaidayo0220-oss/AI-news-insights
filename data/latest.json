@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:47:51.152Z",
+  "generatedAt": "2026-12-12T10:51:09.610Z",
   "sources": [
     {
       "id": "itmedia",
@@ -19,82 +19,129 @@
   ],
   "articleCount": 95,
   "aiSummary": {
-    "available": true,
-    "overview": "本日のIT・テクノロジー分野では、AI分野の急激な発展と、それに伴う社会への多大な影響を示すニュースが際立っています。特に、Anthropicのダリオ・アモデイCEOのパーソン・オブ・ザ・イヤー選出や、Googleなどの新型音声認識・AIエージェントの相次ぐ発表が目を引きます。一方で、楽天証券やJFAなどの大規模な情報漏えい事案や不正アクセスも相次ぎ、セキュリティ対策の強化が急務となっている傾向がうかがえます。",
-    "highlights": [
-      {
-        "title": "AI企業Anthropicのダリオ・アモデイCEOがTIME誌の2026年パーソン・オブ・ザ・イヤーに選ばれる",
-        "reason": "生成AIの急速な台頭と産業へのインパクトを象徴する出来事であり、テクノロジー業界全体への影響が非常に大きいため。",
-        "articleId": "92e27a7f"
-      },
-      {
-        "title": "楽天証券も「KARTE」経由で漏えい　顧客情報最大156万8000件",
-        "reason": "外部サービス経由で最大156万件を超える大規模な顧客情報が漏えいしており、サプライチェーンセキュリティの観点から非常に影響範囲が広いため。",
-        "articleId": "39ff36b6"
-      },
-      {
-        "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-        "reason": "音声認識・文字起こしAIの精度向上とエコシステム全体への展開を示しており、今後のビジネスや日常のIT利用に直結する重要技術だから。",
-        "articleId": "39ff3ab5"
-      },
-      {
-        "title": "サッカー協会アプリ、約250万件に漏えいのおそれ　退会者の顔写真も──JFA「保持期間は定めておらず」",
-        "reason": "約250万件という膨大な個人情報や退会者の顔写真が含まれており、データ保持ポリシーや組織のセキュリティ体制の課題を浮き彫りにしているため。",
-        "articleId": "39ff3713"
-      },
-      {
-        "title": "「楽天証券離れ」止まらず？　松井証券への国内株移管、12月は20倍の見込み",
-        "reason": "大手ネット証券間でのユーザーの動向や市場シェアの変動を如実に示す具体的な数値であり、フィンテック分野の大きなトレンドとして注目されるため。",
-        "articleId": "39ff41f9",
-        "analysis": {
-          "summary": "松井証券への楽天証券からの国内株移管額が、12月には1〜10月の単月平均の20倍に達する見込みであることが明らかになった。ネット証券業界における顧客の流出入の激化と、競合他社への乗り換えの動きが顕在化している。手数料改定やサービス内容の変更が顧客の証券会社選択に大きな影響を与えている事実を示している。",
-          "keyPoints": [
-            "松井証券への楽天証券からの12月の国内株移管額が単月平均の20倍に急増する見込み",
-            "ネット証券ユーザーの間で証券会社の切り替え（乗り換え）の動きが活発化している",
-            "具体的な移管増加の背景にはポイントプログラムや手数料体系の変化等の要因が存在すると推測される"
-          ],
-          "keywords": [
-            "楽天証券",
-            "松井証券",
-            "国内株移管",
-            "ネット証券",
-            "顧客流動化"
-          ],
-          "category": "金融",
-          "importanceStars": 4,
-          "importanceReason": "主要ネット証券間の顧客争奪戦の実態と、ユーザーのスイッチングコスト低下に伴う流動化リスクを示す重要なしるしだから。",
-          "consultantPoints": [
-            "顧客のスイッチングコスト低下に対する自社サービスの競争力維持・向上策の検討",
-            "他社への流出を防ぐためのロイヤルティプログラムおよび手数料戦略の見直し",
-            "競合の動向を即座に検知し対抗策を打つためのモニタリング体制の強化"
-          ],
-          "issue": "ネット証券各社はどのような差別化戦略と顧客維持策を講じるべきか？",
-          "hypotheses": [
-            "楽天証券でのポイント還元率や手数料の改定が今回の大量移管の直接の引き金となった可能性が高い",
-            "松井証券以外の中堅・大手証券会社へも同様の資金・株の流入が起きていると推測される",
-            "今後は証券会社間で顧客囲い込みのためのさらなるサービス拡充やキャンペーン競争が激化する"
-          ],
-          "businessImpact": {
-            "company": "証券会社間での顧客争奪が激化し、リテンションコストが増加する",
-            "consumer": "自身の投資スタイルやコストメリットに合わせ、証券会社を乗り換える選択肢がより身近になる",
-            "market": "ネット証券市場におけるシェア構造に変動が生じる契機となる",
-            "economy": "個人投資家の資金移動が活発化し、証券業界全体のサービス品質向上につながる"
-          },
-          "actions": [
-            "楽天証券からの資金・株式移管が急増した具体的な制度的・サービス的背景の調査",
-            "松井証券が実施しているキャンペーンや新規顧客獲得施策の分析",
-            "主要ネット証券各社の最新の手数料体系およびポイントサービスの比較"
-          ],
-          "readingNotes": {
-            "learning": "ネット証券業界では、わずかな条件変更やサービス差が急速な顧客の流出入（乗り換え）を引き起こす。",
-            "insight": "ユーザーは特定のプラットフォームに固定化されず、常にコストや利便性を比較して動く賢い消費者層である。",
-            "tomorrow": "自社サービスにおける顧客のスイッチングコストと解約・流出リスクの要因を整理し、対策の初期検討を行う。"
-          }
-        }
-      }
-    ]
+    "available": false,
+    "overview": "",
+    "highlights": [],
+    "error": "Gemini APIエラー: HTTP 503"
   },
   "articles": [
+    {
+      "id": "gigazine:e1fa3b55",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "excerpt": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:debf30f",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "excerpt": "Apple初の折りたたみ式スマートフォン「iPhone Duo」は、端末の向きや折り曲げる角度に応じてアプリのレイアウトが変化する仕組みを備えています。また、内側の大画面ディスプレイでは2つのアプリを左右に並べて操作することも可能です。Appleが開発者向けの講演で紹介したiPhone Duo独自のUI設計を参考に、実際にアプリがどのように動作するのかを動画を交えてチェックしてみました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:f368f20d",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "publishedAt": "2026-12-12T07:15:00.000Z",
+      "excerpt": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:6452cf8b",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+      "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+      "publishedAt": "2026-12-12T06:00:00.000Z",
+      "excerpt": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自のブラウザエンジン「Gecko」の導入を阻むAppleの条件について説明しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:98dccba3",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+      "url": "https://gigazine.net/news/20261212-tsuzuri/",
+      "publishedAt": "2026-12-12T03:00:00.000Z",
+      "excerpt": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存文章の解析まで実際に使ってみました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:28824972",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "publishedAt": "2026-12-12T00:26:31.000Z",
+      "excerpt": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
+    {
+      "id": "gigazine:70afef8e",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "楽器の演奏をしている子どもは認知能力や学業成績が優れている可能性",
+      "url": "https://gigazine.net/news/20261212-musically-trained-children-higher-intelligence/",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "excerpt": "幼少期は脳の発達にとって重要な時期であり、この時期にさまざまな経験をすることが脳の構造や機能に影響を与える可能性があります。新たな研究では、楽器の演奏をしている子どもは認知能力が高く、学業テストで良い成績を取る傾向があると判明しました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:1d4ab01a",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展",
+      "url": "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
+      "publishedAt": "2026-12-11T23:00:00.000Z",
+      "excerpt": "モーションキャプチャ俳優のガイ・フォート氏が、「グランド・セフト・オートVI(GTA6)」でキャラクターを演じたはずだがどのキャラクターなのか分からない、という悩みを共有しました。この報告を受けてGAT6のファンがキャラクターを探し始めています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:5e6030f5",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
+      "url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "excerpt": "世界最大級のゲーム表彰イベント・The Game Awardsが開催され、協力型マルチプレイヤーアドベンチャーゲームの「Big Walk」が、社会的な意義や深いメッセージ性を持つ作品に贈られるGames for Impact賞を受賞しました。Big Walkの開発元であるオーストラリアのインディーゲームスタジオHouse Houseの共同創設者であるジェイク・ストラッサー氏は、受賞の際に「XBOXをボイコットしよう」と語ったことが大きな話題を呼んでいます。 続きを読む..."
+    },
+    {
+      "id": "gigazine:4866274b",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+      "url": "https://gigazine.net/news/20261211-openwhispr/",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "excerpt": "音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に対応した会議の文字起こしや音声・動画ファイルの書き起こしまで行えるオープンソースアプリ「OpenWhispr」を使ってみました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff42b3",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？　初報から3週間後の初会見で語ったこと",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+      "publishedAt": "2026-12-11T12:33:24.000Z",
+      "excerpt": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和氏（経営企画本部管掌）が登壇した。"
+    },
+    {
+      "id": "gigazine:88aabb89",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発",
+      "url": "https://gigazine.net/news/20261211-danish-sns-theta/",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "excerpt": "単一の民間企業ではなく、複数の組織が所有することでプラットフォームの持続可能性を高めることを目標に設計されたデンマークのSNS「Theta」が、サービス開始から2日で8万6000人のユーザーを集めたことが分かりました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:bf3b2970",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "「史上最悪のレンタカー体験」をブロガーが告白",
+      "url": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "excerpt": "「史上最悪のレンタカーを借りることになった」とブロガーのロンさんが報告しています。 続きを読む..."
+    },
     {
       "id": "itmedia:39ff41f9",
       "sourceId": "itmedia",
@@ -348,15 +395,6 @@
       "excerpt": "Googleで14年間にわたってエンジニアとして働いてきたというジェフ・クリングナー氏が、AIの安全性に関する懸念から同社を退職したことを明らかにしました。 続きを読む..."
     },
     {
-      "id": "gigazine:df70d45f",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "Androidスマートフォン上で本物のiOSを普通のアプリとして起動できる「iDroid」が登場",
-      "url": "https://gigazine.net/news/20261211-idroid/",
-      "publishedAt": "2026-12-11T02:15:00.000Z",
-      "excerpt": "Androidスマートフォン上でiOSを実行できるオープンソースのアプリ「iDroid」が登場しました。端末のroot化やOSの入れ替えは不要で、最大120fpsでの描画にも対応しています。 続きを読む..."
-    },
-    {
       "id": "itmedia:39ff3751",
       "sourceId": "itmedia",
       "sourceName": "ITmedia NEWS",
@@ -366,15 +404,6 @@
       "excerpt": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。"
     },
     {
-      "id": "gigazine:92e27a7f",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "AI企業Anthropicのダリオ・アモデイCEOがTIME誌の2026年パーソン・オブ・ザ・イヤーに選ばれる",
-      "url": "https://gigazine.net/news/20261211-person-of-the-year-dario-amodei/",
-      "publishedAt": "2026-12-11T02:13:00.000Z",
-      "excerpt": "Anthropicの共同創業者でCEOを務めるダリオ・アモデイ氏が、これまでバラク・オバマ元アメリカ大統領やイーロン・マスク氏などが選出されているTIME誌の「パーソン・オブ・ザ・イヤー(今年の人)」2026年版に選ばれました。 続きを読む..."
-    },
-    {
       "id": "itmedia:39ff3732",
       "sourceId": "itmedia",
       "sourceName": "ITmedia NEWS",
@@ -382,15 +411,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
       "publishedAt": "2026-12-11T02:09:31.000Z",
       "excerpt": "一部の顧客のWebサイトに不正なプログラムが設置され、サーバの管理者権限を取得されたことで、顧客情報を含むデータが外部に持ち出されたことが判明した。"
-    },
-    {
-      "id": "gigazine:95946c9d",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有",
-      "url": "https://gigazine.net/news/20261211-claude-duet/",
-      "publishedAt": "2026-12-11T01:40:00.000Z",
-      "excerpt": "AnthropicがAIエージェント「Claude Duet」を正式リリースしました。 続きを読む..."
     },
     {
       "id": "itmedia:39ff3713",
@@ -418,15 +438,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
       "publishedAt": "2026-12-11T01:01:09.000Z",
       "excerpt": "攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制限を回避して開発環境に侵入していた。"
-    },
-    {
-      "id": "gigazine:c2b5a2fd",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "GitHubで受け取るはずの寄付金が全額手数料として徴収されていたことが判明",
-      "url": "https://gigazine.net/news/20261211-github-sponsors-donation-fee/",
-      "publishedAt": "2026-12-11T00:52:00.000Z",
-      "excerpt": "オープンソースソフトウェアの開発者を金銭的に支援できるGitHubの寄付機能「GitHub Sponsors」で、寄付金と手数料が入れ替わるバグが発生していたことが判明しました。無料の地図サービス「OpenFreeMap」の開発者が約2年間にわたって1回限りの寄付金がGitHubの手数料として処理されていたことを報告しています。 続きを読む..."
     },
     {
       "id": "itmedia:39feca36",
@@ -483,24 +494,6 @@
       "excerpt": "TIME誌は、2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選出した。同氏は2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾る。「今年の人」は、良くも悪くもその年に大きな影響を与えた人物を選ぶものだ。特集では、AIの危険性を警告しながら開発競争を主導する同氏の矛盾にも焦点を当てた。"
     },
     {
-      "id": "gigazine:bc32ca",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "スウェーデンが政府機関間のチャットにプロトコルとしてMatrixを公式推奨",
-      "url": "https://gigazine.net/news/20261211-sweden-matrix/",
-      "publishedAt": "2026-12-10T22:00:00.000Z",
-      "excerpt": "ヨーロッパでは政府機関がチャットなどの連絡ツールにオープン標準通信プロトコルの「Matrix」を採用する事例が増えています。スウェーデンでは、41の政府機関・公的機関からなるデジタル連携プログラム・eSamが加盟機関に対して、Matrixの使用を正式に推奨しています。 続きを読む..."
-    },
-    {
-      "id": "gigazine:26c1ff2d",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "5000時間以上ある膨大なインターネットアーカイブのライブラリをテレビっぽく40チャンネルで24時間再生する「SPELUNKR」",
-      "url": "https://gigazine.net/news/20261210-spelunkr/",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "excerpt": "動画配信サービスでは膨大な作品の中から見たい番組を自分で選び続ける必要があり、かつてのテレビのようにチャンネルを合わせて偶然の出会いを楽しむ体験は減っています。そこで、非営利デジタル図書館のインターネットアーカイブに眠る過去の映像やVHS録画を集め、40のテーマ別チャンネルで24時間ライブ同期再生する無料サービスが「SPELUNKR」です。 続きを読む..."
-    },
-    {
       "id": "itmedia:4b7c2cd1",
       "sourceId": "itmedia",
       "sourceName": "ITmedia NEWS",
@@ -508,51 +501,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934/",
       "publishedAt": "2026-12-10T12:07:34.000Z",
       "excerpt": "NTTドコモビジネスの社内に200人超の「AI上司」がいる。資料レビューから業務相談までこなし、上司の性格や仕事の“流儀”も反映する。どうやって作り、上司と部下の働き方はどう変わったのか。双方に話を聞いた。"
-    },
-    {
-      "id": "gigazine:6038c854",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "教室に空気清浄機を設置すると子どもの欠席が減ったという調査結果",
-      "url": "https://gigazine.net/news/20261210-classroom-air-purifiers-fewer-absences-kids/",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "excerpt": "空気清浄機は室内の空気を取り込み、内部のフィルターで花粉やハウスダストなどの粒子を捕捉することで空気を浄化する家電製品です。アメリカのカリフォルニア州オークランドの学校で行われた実験で、「教室に空気清浄機を設置すると子どもの欠席が減った」という結果が報告されました。 続きを読む..."
-    },
-    {
-      "id": "gigazine:b7e4fc8f",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "無料のLibreOfficeのダウンロード数と寄付数が過去最高を記録",
-      "url": "https://gigazine.net/news/20261210-record-number-downloads-donations-libreoffice/",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "excerpt": "個人・商用を問わず完全無料で使えるオープンソースの総合オフィススイートであるLibreOfficeが、過去最高のダウンロード数と寄付数を記録したと発表しました。 続きを読む..."
-    },
-    {
-      "id": "gigazine:f721e4a8",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため",
-      "url": "https://gigazine.net/news/20261210-kodak-microfilm/",
-      "publishedAt": "2026-12-10T10:05:00.000Z",
-      "excerpt": "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました。背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります。 続きを読む..."
-    },
-    {
-      "id": "gigazine:673df754",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
-      "url": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
-      "publishedAt": "2026-12-10T10:05:00.000Z",
-      "excerpt": "AI開発企業のAnthropicが2026年12月9日に、AIの事前学習に用いられるデータが、人間の意図に反するAIの振る舞いを引き起こす大きな要因になり得るという研究結果を発表しました。AIの安全性を検証するために公開された研究論文や実験データが、かえってAIに有害な振る舞いを学習させてしまったとみられるケースも確認されています。 続きを読む..."
-    },
-    {
-      "id": "gigazine:efa05f5f",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定",
-      "url": "https://gigazine.net/news/20261210-ai-find-dwarf-planet/",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "excerpt": "天文台が撮影した画像をAIの「Claude Fable 5.2」に読み込ませることで準惑星候補を特定したと、博士課程の学生が報告しました。特定までにかかった時間はわずか5時間だったとのことです。 続きを読む..."
     },
     {
       "id": "itmedia:4b7c220a",
@@ -771,15 +719,6 @@
       "excerpt": "英政府が2027年5月26日から16歳未満のSNS利用を禁止し、違反したプラットフォームには最大1800万ポンド（約37億6000万円）または全世界の収益の10％相当の罰金が科せられる。"
     },
     {
-      "id": "itmedia:cc39315a",
-      "sourceId": "itmedia",
-      "sourceName": "ITmedia NEWS",
-      "title": "Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数【復旧】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
-      "publishedAt": "2026-12-09T07:30:43.000Z",
-      "excerpt": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。"
-    },
-    {
       "id": "itmedia:cc393803",
       "sourceId": "itmedia",
       "sourceName": "ITmedia NEWS",
@@ -814,15 +753,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
       "publishedAt": "2026-12-09T03:00:00.000Z",
       "excerpt": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
-    },
-    {
-      "id": "itmedia:cc3930bf",
-      "sourceId": "itmedia",
-      "sourceName": "ITmedia NEWS",
-      "title": "「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003853/",
-      "publishedAt": "2026-12-09T01:12:46.000Z",
-      "excerpt": "対象期間は2008年から2026年で、ゲスト購入の顧客や退会済みの顧客も含む。"
     },
     {
       "id": "publickey:742d635b",

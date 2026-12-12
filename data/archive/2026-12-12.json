@@ -1,0 +1,884 @@
+{
+  "generatedAt": "2026-12-12T10:51:09.610Z",
+  "sources": [
+    {
+      "id": "itmedia",
+      "name": "ITmedia NEWS",
+      "homepage": "https://www.itmedia.co.jp/news/"
+    },
+    {
+      "id": "publickey",
+      "name": "Publickey",
+      "homepage": "https://www.publickey1.jp/"
+    },
+    {
+      "id": "gigazine",
+      "name": "GIGAZINE",
+      "homepage": "https://gigazine.net/"
+    }
+  ],
+  "articleCount": 95,
+  "aiSummary": {
+    "available": false,
+    "overview": "",
+    "highlights": [],
+    "error": "Gemini APIエラー: HTTP 503"
+  },
+  "articles": [
+    {
+      "id": "gigazine:e1fa3b55",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "excerpt": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:debf30f",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "excerpt": "Apple初の折りたたみ式スマートフォン「iPhone Duo」は、端末の向きや折り曲げる角度に応じてアプリのレイアウトが変化する仕組みを備えています。また、内側の大画面ディスプレイでは2つのアプリを左右に並べて操作することも可能です。Appleが開発者向けの講演で紹介したiPhone Duo独自のUI設計を参考に、実際にアプリがどのように動作するのかを動画を交えてチェックしてみました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:f368f20d",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "publishedAt": "2026-12-12T07:15:00.000Z",
+      "excerpt": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:6452cf8b",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+      "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+      "publishedAt": "2026-12-12T06:00:00.000Z",
+      "excerpt": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自のブラウザエンジン「Gecko」の導入を阻むAppleの条件について説明しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:98dccba3",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+      "url": "https://gigazine.net/news/20261212-tsuzuri/",
+      "publishedAt": "2026-12-12T03:00:00.000Z",
+      "excerpt": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存文章の解析まで実際に使ってみました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:28824972",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "publishedAt": "2026-12-12T00:26:31.000Z",
+      "excerpt": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
+    {
+      "id": "gigazine:70afef8e",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "楽器の演奏をしている子どもは認知能力や学業成績が優れている可能性",
+      "url": "https://gigazine.net/news/20261212-musically-trained-children-higher-intelligence/",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "excerpt": "幼少期は脳の発達にとって重要な時期であり、この時期にさまざまな経験をすることが脳の構造や機能に影響を与える可能性があります。新たな研究では、楽器の演奏をしている子どもは認知能力が高く、学業テストで良い成績を取る傾向があると判明しました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:1d4ab01a",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展",
+      "url": "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
+      "publishedAt": "2026-12-11T23:00:00.000Z",
+      "excerpt": "モーションキャプチャ俳優のガイ・フォート氏が、「グランド・セフト・オートVI(GTA6)」でキャラクターを演じたはずだがどのキャラクターなのか分からない、という悩みを共有しました。この報告を受けてGAT6のファンがキャラクターを探し始めています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:5e6030f5",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
+      "url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "excerpt": "世界最大級のゲーム表彰イベント・The Game Awardsが開催され、協力型マルチプレイヤーアドベンチャーゲームの「Big Walk」が、社会的な意義や深いメッセージ性を持つ作品に贈られるGames for Impact賞を受賞しました。Big Walkの開発元であるオーストラリアのインディーゲームスタジオHouse Houseの共同創設者であるジェイク・ストラッサー氏は、受賞の際に「XBOXをボイコットしよう」と語ったことが大きな話題を呼んでいます。 続きを読む..."
+    },
+    {
+      "id": "gigazine:4866274b",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+      "url": "https://gigazine.net/news/20261211-openwhispr/",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "excerpt": "音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に対応した会議の文字起こしや音声・動画ファイルの書き起こしまで行えるオープンソースアプリ「OpenWhispr」を使ってみました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff42b3",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？　初報から3週間後の初会見で語ったこと",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+      "publishedAt": "2026-12-11T12:33:24.000Z",
+      "excerpt": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和氏（経営企画本部管掌）が登壇した。"
+    },
+    {
+      "id": "gigazine:88aabb89",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発",
+      "url": "https://gigazine.net/news/20261211-danish-sns-theta/",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "excerpt": "単一の民間企業ではなく、複数の組織が所有することでプラットフォームの持続可能性を高めることを目標に設計されたデンマークのSNS「Theta」が、サービス開始から2日で8万6000人のユーザーを集めたことが分かりました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:bf3b2970",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "「史上最悪のレンタカー体験」をブロガーが告白",
+      "url": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "excerpt": "「史上最悪のレンタカーを借りることになった」とブロガーのロンさんが報告しています。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff41f9",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「楽天証券離れ」止まらず？　松井証券への国内株移管、12月は20倍の見込み",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
+      "publishedAt": "2026-12-11T10:03:36.000Z",
+      "excerpt": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。"
+    },
+    {
+      "id": "gigazine:4483d9e",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "2026年12月11日のヘッドラインニュース",
+      "url": "https://gigazine.net/news/20261211-headline/",
+      "publishedAt": "2026-12-11T09:38:00.000Z",
+      "excerpt": "2005年にPlayStation 2向けに発売されたRPG「テイルズ オブ ジ アビス」が、20年以上の時を経てフルリメイクされることが発表されました。オリジナル版は「テイルズ オブ」シリーズの10周年記念作品で、フルリメイク版はシリーズ30周年を記念した作品となっています。タイトルは「テイルズ オブ ジ アビス リプライズ」で、2027年にPlayStation 5、Nintendo Switch 2、Xbox Series X|S、Steam向けに発売予定です。 続きを読む..."
+    },
+    {
+      "id": "gigazine:a7ad620d",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
+      "url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+      "publishedAt": "2026-12-11T09:37:00.000Z",
+      "excerpt": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff41da",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+      "publishedAt": "2026-12-11T09:09:27.000Z",
+      "excerpt": "米ElevenLabsによるKotoba Technologiesの買収を受け、国の生成AI開発支援事業「GENIAC」の採択事業者が海外企業に買収された場合、研究成果をどう扱うのかをNEDOに聞いた。"
+    },
+    {
+      "id": "gigazine:41a636c",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "50万年前の人類も思い出の品として「お土産」を集めていた可能性",
+      "url": "https://gigazine.net/news/20261211-early-humans-collect-keepsakes/",
+      "publishedAt": "2026-12-11T08:40:00.000Z",
+      "excerpt": "旅行先で購入したお土産や旅先で拾った貝殻など、思い出の詰まった品を手元に残している人は多いはず。イスラエルのテルアビブ大学やイギリスのオックスフォード大学の研究チームは、約50万年前の人類も思い出を残すために物を収集・保管していた可能性があり、こうした習慣が人間の記憶能力の進化にも影響を与えた可能性があるとする論文を発表しました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff3f11",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
+      "publishedAt": "2026-12-11T08:28:12.000Z",
+      "excerpt": "日本航空（JAL）は12月9日、機内に持ち込めるモバイルバッテリーの容量上限を、2027年1月1日搭乗分から100Wh以下に引き下げると発表した。年をまたいで旅行する場合、往路と復路で上限が変わる。"
+    },
+    {
+      "id": "gigazine:f83af82c",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "赤肉メロンの果実感はじける「三ツ矢芳醇メロンスパークリング」レビュー",
+      "url": "https://gigazine.net/news/20261211-mitsuya-houjun-melon/",
+      "publishedAt": "2026-12-11T08:17:00.000Z",
+      "excerpt": "アサヒ飲料の三ツ矢サイダーシリーズから、完熟メロンの甘さと華やかな香りが特長の「三ツ矢芳醇メロンスパークリング」が2026年12月1日に登場しました。完熟メロン果汁と赤肉メロンシロップで芳醇(ほうじゅん)な味わいになっているとのことなので、実際に購入して飲んでみました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:b55bd7f6",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "YouTubeが「書籍」向け専用ページを新設しオーディオブック・読み上げ動画・レビューや考察などを一括提供",
+      "url": "https://gigazine.net/news/20261211-youtube-books-page/",
+      "publishedAt": "2026-12-11T07:35:00.000Z",
+      "excerpt": "YouTubeは動画共有サイトですが、本好きの集う場にもなっていて「BookTube」のようなコミュニティが形成されています。こうしたファンダムを手軽に探索できるように、YouTubeが書籍専用ページを新設したことを発表しました。オーディオブック事業にも参入し、Amazon Audibleなどと戦っていくことになります。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff3b31",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+      "publishedAt": "2026-12-11T06:29:01.000Z",
+      "excerpt": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。"
+    },
+    {
+      "id": "gigazine:6b0ede2c",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Blueskyのポストが画像として共有可能に＆ハッシュタグ長押しで投稿可能に",
+      "url": "https://gigazine.net/news/20261211-bluesky-as-image/",
+      "publishedAt": "2026-12-11T06:06:00.000Z",
+      "excerpt": "Blueskyは2026年12月11日にバージョン1.139.1をリリースしました。新たに、ポストを画像化してそのまま誰かに送ったりSNSに投稿したり共有できる機能や、ハッシュタグを長押しすることでハッシュタグ付きで投稿できる機能が追加されました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:a2050991",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "紙製なのに28日間も水を入れておけるボトルが開発される、ふやけにくい紙ストローへの応用も可能か",
+      "url": "https://gigazine.net/news/20261211-paper-based-bottle/",
+      "publishedAt": "2026-12-11T05:50:00.000Z",
+      "excerpt": "イギリスのユニバーシティ・カレッジ・ロンドン(UCL)の研究チームが、プラスチック製の内張りを使わずに28日間も水を保存できる紙製ボトルを開発しました。ボトルに使われている新素材は生分解性も備えており、使い捨ての紙コップや食品容器などで使われているプラスチック製の内張りに代わる素材として期待されています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:7e842dce",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "NVIDIAのCEOに復帰したジェンスン・フアンの給料が1ドルに",
+      "url": "https://gigazine.net/news/20261211-jensen-huang-pay/",
+      "publishedAt": "2026-12-11T05:43:00.000Z",
+      "excerpt": "NVIDIAのジェンスン・フアン氏は、中国のスパイであることが疑われている女性との不倫が発覚したことで2026年11月12日にCEOを辞任した後、11月23日にCEOに復帰しました。NVIDIAがアメリカ証券取引委員会(SEC)へ提出した書類の中で、再任したフアンCEOの年間基本給を1ドル(約160円)に減額することを決定したと記しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:463f242c",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "アーマード・コア新作『ARMORED CORE PRISONER’S VIGIL』が発表される、2027年発売で2人協力プレイも可能",
+      "url": "https://gigazine.net/news/20261211-armored-core-prisoners-vigil/",
+      "publishedAt": "2026-12-11T05:27:00.000Z",
+      "excerpt": "フロム・ソフトウェアがメカアクションゲーム「ARMORED CORE」シリーズの最新作として『ARMORED CORE PRISONER’S VIGIL』を発表しました。発売時期は2027年を予定しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:cb65ea1e",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Googleのスマートグラス「Google Intelligent Eyewear」販売開始、実物はどんな感じか？",
+      "url": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
+      "publishedAt": "2026-12-11T04:25:00.000Z",
+      "excerpt": "GoogleがSamsungやメガネブランドのGentle Monster、Warby Parkerと共同で開発したスマートグラス「Google Intelligent Eyewear」が2026年12月10日に発売されました。AIアシスタントのGeminiを搭載し、スマートフォンを取り出すことなくさまざまな操作が可能なGoogle Intelligent Eyewearについて、海外メディアが続々と実機レビューを公開しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:32ad4cf5",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "ChatGPTは電気と水をどれくらい消費するのか？",
+      "url": "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/",
+      "publishedAt": "2026-12-11T04:19:00.000Z",
+      "excerpt": "OpenAIが「AIが質問に答えるためにどれほどの水と電力が必要なのか？」について調査し、その結果を公表しています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:7a2892e6",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "NAND型メモリのスポット価格がわずか1週間で20％以上急落、在庫処分が行われるほどで2027年にSSD価格が下がるかも",
+      "url": "https://gigazine.net/news/20261211-nand-flash-memory-spot-price-down/",
+      "publishedAt": "2026-12-11T04:10:00.000Z",
+      "excerpt": "調査会社の分析により、NAND型フラッシュメモリのスポット価格が大きく動いて価格の低下が見られていることが分かりました。資金繰りに迫られる売り手が在庫処分を余儀なくされているとも考えられています。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff3ad4",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+      "publishedAt": "2026-12-11T04:06:11.000Z",
+      "excerpt": "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。"
+    },
+    {
+      "id": "gigazine:891bc19",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
+      "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
+      "publishedAt": "2026-12-11T03:54:00.000Z",
+      "excerpt": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適用した初のモデルで、「オーディオモデルの新たな時代を切り開く」とアピールされています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:bb8746d1",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "iPhoneをローンで購入できる「Managed Financing」をAppleが発表、滞納するとアプリがブロックされることも",
+      "url": "https://gigazine.net/news/20261211-iphone-managed-financing/",
+      "publishedAt": "2026-12-11T03:36:00.000Z",
+      "excerpt": "Appleが一部地域向けに、金融機関のローンを利用してiPhoneを購入できるようにする「Managed Financing」を発表しました。まずは南アフリカ向けに提供されます。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff3ab5",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "publishedAt": "2026-12-11T03:32:56.000Z",
+      "excerpt": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
+    },
+    {
+      "id": "gigazine:69bb90cc",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "画像・動画・テキスト・音声をすべてコードで生成して1つのSVGファイルにまとめられるAI「Qwen-SVG」をAlibabaが発表",
+      "url": "https://gigazine.net/news/20261211-qwen-svg/",
+      "publishedAt": "2026-12-11T03:17:00.000Z",
+      "excerpt": "中国のAlibabaのAI開発チームであるQwenチームが、画像や動画、テキスト、音声をすべてコードとして生成するAI「Qwen-SVG」を発表しました。Qwen-SVGは異なる種類のメディアを1つのSVGファイルにまとめることが可能で、生成後もコードを書き換えることで個々の構成要素を編集できます。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff2793",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "excerpt": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
+    },
+    {
+      "id": "gigazine:f554cced",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し",
+      "url": "https://gigazine.net/news/20261211-cloudflare-1111-withdrawal-from-belgium/",
+      "publishedAt": "2026-12-11T02:58:00.000Z",
+      "excerpt": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」を、2027年1月2日付けでベルギーから撤退させることを表明しました。この決定は、スポーツ専門の配信サービス・DAZNやThe 12th Playerの訴えを受けて裁判所が出した、海賊版サイトへのアクセスのブロック命令を受けてのものです。 続きを読む..."
+    },
+    {
+      "id": "gigazine:c8f2d367",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "トイレのウイルスはわずか24時間で寝室・リビング・キッチンにまで広がることが実験で判明",
+      "url": "https://gigazine.net/news/20261211-viruses-easily-bathroom-household-areas/",
+      "publishedAt": "2026-12-11T02:50:00.000Z",
+      "excerpt": "家庭内のトイレに付着したウイルスはわずか24時間で寝室の枕やリビングのテレビのリモコン、キッチンの冷蔵庫の取っ手などにまで広がることが、アリゾナ大学などの研究チームによる実験で明らかになりました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:853c61ed",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
+      "url": "https://gigazine.net/news/20261211-alphafold-kinome/",
+      "publishedAt": "2026-12-11T02:42:00.000Z",
+      "excerpt": "現地時間の2026年12月10日、AI研究開発組織であるGoogle DeepMindが、キナーゼがタンパク質のオンオフを切り替えて細胞の意思決定を調整する仕組みを予測し、疾患の理解を深めるのに役立つAI「AlphaFold Kinome」を発表しました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:4b7c296d",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
+      "publishedAt": "2026-12-11T02:20:24.000Z",
+      "excerpt": "Luupが「私は飲酒運転してません」という文言をラッピングした電動キックボードの展開を発表した。安全啓発運動の一環として、同日から年末にかけて渋谷で30台以上を展開。飲酒運転の防止につなげるという。"
+    },
+    {
+      "id": "itmedia:39ff3770",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "グーグルマップの悪質口コミに140万円の賠償命令　投稿者特定の調査費用を全額認定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
+      "publishedAt": "2026-12-11T02:20:16.000Z",
+      "excerpt": "飼い猫の検査費に不満を抱いた母子が2023年9月にグーグルマップへ投稿した口コミを巡る訴訟で、大阪地裁は慰謝料計70万円に加え、投稿者特定の調査費用約60万円の全額を損害と認めた。"
+    },
+    {
+      "id": "gigazine:759f6387",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Googleのエンジニアが「AI開発の無謀なペース」を理由に同社を退職",
+      "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
+      "publishedAt": "2026-12-11T02:20:00.000Z",
+      "excerpt": "Googleで14年間にわたってエンジニアとして働いてきたというジェフ・クリングナー氏が、AIの安全性に関する懸念から同社を退職したことを明らかにしました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:39ff3751",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+      "publishedAt": "2026-12-11T02:14:25.000Z",
+      "excerpt": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。"
+    },
+    {
+      "id": "itmedia:39ff3732",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+      "publishedAt": "2026-12-11T02:09:31.000Z",
+      "excerpt": "一部の顧客のWebサイトに不正なプログラムが設置され、サーバの管理者権限を取得されたことで、顧客情報を含むデータが外部に持ち出されたことが判明した。"
+    },
+    {
+      "id": "itmedia:39ff3713",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "サッカー協会アプリ、約250万件に漏えいのおそれ　退会者の顔写真も──JFA「保持期間は定めておらず」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
+      "publishedAt": "2026-12-11T01:31:03.000Z",
+      "excerpt": "日本サッカー協会（JFA）は12月9日、公式アプリ「JFA Passport」への不正アクセスを巡り、JFA ID会員の情報約250万件に漏えいのおそれがあると発表した。ITmedia NEWSの取材に対し、退会者の顔写真などの情報を、保持期間を定めずに残していると回答した。"
+    },
+    {
+      "id": "itmedia:39ff36f4",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "YouTube、書籍専用ページを開設　オーディオブック市場でAudible対抗か",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003943/",
+      "publishedAt": "2026-12-11T01:02:43.000Z",
+      "excerpt": "YouTubeは、書籍関連コンテンツを集約した専用ページ「youtube.com/books」を米国で開設したと発表した。公式のオーディオブックに加え、書評や読書会、作家による動画などをジャンル別に探せる。読みたい本リストへの保存や途中再開機能、YouTube Shoppingによる書籍販売リンクも備え、2027年にさらなる拡充を予定する。"
+    },
+    {
+      "id": "itmedia:39ff36d5",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「食べログ」開発環境に不正アクセス　氏名など8.5万件流出の恐れ　開発パートナー向けゲートウェイから侵入",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+      "publishedAt": "2026-12-11T01:01:09.000Z",
+      "excerpt": "攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制限を回避して開発環境に侵入していた。"
+    },
+    {
+      "id": "itmedia:39feca36",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "プリンタのQRコードを読み取ったらアダルトサイトに飛ばされた　英国各地のXerox製品で　原因は……",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003864/",
+      "publishedAt": "2026-12-11T00:47:00.000Z",
+      "excerpt": "米Xeroxのプリンタに付いていたQRコードを読み取ったらアダルトサイトにつながった――英国でそんな事案が報告された。"
+    },
+    {
+      "id": "itmedia:39ff36b6",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "楽天証券も「KARTE」経由で漏えい　顧客情報最大156万8000件",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/",
+      "publishedAt": "2026-12-11T00:34:13.000Z",
+      "excerpt": "11月に発表した自社サーバへの不正アクセスによる漏えいと異なり、他社のサービス経由で漏えいした事案だ。"
+    },
+    {
+      "id": "itmedia:39ff33ed",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+      "publishedAt": "2026-12-10T23:27:01.000Z",
+      "excerpt": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。"
+    },
+    {
+      "id": "itmedia:39ff33af",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "全銀協、12万人分の個人情報漏えいの恐れ　一部借り入れ情報も　「タイムズカー」漏えいの申告者にも影響か",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
+      "publishedAt": "2026-12-10T23:14:43.000Z",
+      "excerpt": "漏えいの対象となった申し込み時期（9月14日以降）は、タイムズカー漏えい被害者が申告した時期と重なっている。"
+    },
+    {
+      "id": "itmedia:39ff33ce",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "国税庁サイト停止続く　「不審な通信」で9日夜からメンテ、復旧のめど示さず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003938/",
+      "publishedAt": "2026-12-10T22:45:59.000Z",
+      "excerpt": "12月9日夜から停止中。11日朝の時点でも復旧しておらず、仮ページが表示される状態だ。復旧のめども示していない。"
+    },
+    {
+      "id": "itmedia:39ff3390",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+      "publishedAt": "2026-12-10T22:11:07.000Z",
+      "excerpt": "TIME誌は、2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選出した。同氏は2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾る。「今年の人」は、良くも悪くもその年に大きな影響を与えた人物を選ぶものだ。特集では、AIの危険性を警告しながら開発競争を主導する同氏の矛盾にも焦点を当てた。"
+    },
+    {
+      "id": "itmedia:4b7c2cd1",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？　見えてきたメリットと限界　NTTドコモビジネスに狙いを聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934/",
+      "publishedAt": "2026-12-10T12:07:34.000Z",
+      "excerpt": "NTTドコモビジネスの社内に200人超の「AI上司」がいる。資料レビューから業務相談までこなし、上司の性格や仕事の“流儀”も反映する。どうやって作り、上司と部下の働き方はどう変わったのか。双方に話を聞いた。"
+    },
+    {
+      "id": "itmedia:4b7c220a",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？　開発の狙いは",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/",
+      "publishedAt": "2026-12-10T09:00:00.000Z",
+      "excerpt": "電気通信大学の新竹純准教授らが、自らまいた種が育つ力で進むロボットを開発した。実験では30日間で約24センチ移動したというが、どういった狙いがあるのか。研究室を訪ね、新竹准教授に話を聞いた。"
+    },
+    {
+      "id": "itmedia:4b7c294e",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "学研の共通IDに不正アクセス　未成年含む最大262万件の個人情報漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+      "publishedAt": "2026-12-10T08:00:03.000Z",
+      "excerpt": "Gakken IDのポータルサイトが脆弱性を突いた不正アクセスを受け、個人情報の一部が外部へ漏えいした。"
+    },
+    {
+      "id": "itmedia:4b7c28b3",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+      "publishedAt": "2026-12-10T07:14:22.000Z",
+      "excerpt": "グラブルは12月21日、ウマ娘は12月23日、プリコネは24日の再開を目指している。"
+    },
+    {
+      "id": "itmedia:4b7c25ac",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ　eスポーツ大会運営に本格参入",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003917/",
+      "publishedAt": "2026-12-10T05:58:43.000Z",
+      "excerpt": "DeNAは12月9日、ライアットゲームズとの提携で2027年から2年間「ヴァロラント」の国内公式大会を主催すると発表し、スポーツ・スマートシティ事業の売上収益を5年間で倍増させる方針を明らかにした。"
+    },
+    {
+      "id": "itmedia:4b7c2530",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか　「ウマ娘」などは停止続く",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
+      "publishedAt": "2026-12-10T04:35:25.000Z",
+      "excerpt": "MMDSの他、同社が管理するサーバも影響を受けており、Cygamesの「ウマ娘 プリティーダービー」などが調査のため停止している。"
+    },
+    {
+      "id": "itmedia:4b7c2511",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証　“惜しい”部分をCodexでひと工夫",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003912/",
+      "publishedAt": "2026-12-10T04:27:01.000Z",
+      "excerpt": "ARグラスは映画やゲーム向けと思われがちだが、PCにつなげば外付けディスプレイにもなる。11月から公式サイトでも買えるようになった「Rokid Max 2」は、多くの近視の人がインサートレンズなしで使えるのも魅力だ。ただ仕事で使うには惜しいところがある。MacBook Proにつないで実力を確かめつつ、そこをCodexの力も借りてなんとかできないか試した。"
+    },
+    {
+      "id": "itmedia:4b7c2229",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "米中がAI巡り予備的協議　首脳会談に向け「協力できる余地あるかも」　米国務長官が説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003909/",
+      "publishedAt": "2026-12-10T04:11:33.000Z",
+      "excerpt": "米中は9月の首脳会談でAIのリスクに関する対話枠組みの設立で合意しており、ルビオ米国務長官は12月9日、今月の首脳会談に向けたAIの安全管理を巡る予備的な交渉が行われていると明らかにした。"
+    },
+    {
+      "id": "itmedia:4b7c21cc",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "空港システム障害の影響で「ゆうパック」配達に一部遅れ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003906/",
+      "publishedAt": "2026-12-10T03:34:18.000Z",
+      "excerpt": "全国的に航空便が遅延・欠航したため、航空便で輸送するゆうパックと郵便物の配達に一部遅れが見込まれるという。"
+    },
+    {
+      "id": "itmedia:4b7bcf36",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「クリスタ」開発元からイラストSNS　独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003896/",
+      "publishedAt": "2026-12-10T03:24:09.000Z",
+      "excerpt": "イラスト制作ソフト「CLIP STUDIO PAINT」を手掛けるセルシスは12月9日、イラスト投稿SNS「Chiact」（チアクト）を発表した。同日から無料でオープンβ版を提供している。主要なSNSがアルゴリズムに基づくコンテンツの掲出を進める中「アルゴリズムに埋もれて届けたい人に届かないというクリエイターの負担をなくす」という。"
+    },
+    {
+      "id": "itmedia:4b7b56f7",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法　欧州チームが実証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
+      "publishedAt": "2026-12-10T03:00:00.000Z",
+      "excerpt": "ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage」は、米Appleの標準メッセージサービス「iMessage」に、利用者に一切気づかれることなく端末情報や利用状況、大まかな所在地域まで推測されてしまうプライバシー上の弱点があることを明らかにした研究報告だ。"
+    },
+    {
+      "id": "itmedia:4b7c216f",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ　車載AIに「Claude」と「GPT-Live」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+      "publishedAt": "2026-12-10T02:58:04.000Z",
+      "excerpt": "EVメーカーのRivianは、Uber向けの無人ロボタクシー「D2」を2028年に投入すると発表した。SUV「R2」をベースに無人運用向けに設計し、後部座席画面でのAI操作にも対応する。また、監視付きハンズフリー運転「Point to Point」の提供開始や、車載AIへの「Claude」「GPT-Live」統合も明らかにした。"
+    },
+    {
+      "id": "itmedia:4b7c2131",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "SaaS管理「applog」で261社分漏えい　APIキーなど認証情報495件　8社の連携先で不正アクセスの可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
+      "publishedAt": "2026-12-10T02:55:51.000Z",
+      "excerpt": "顧客企業が設定していた外部サービスとの連携情報1314件が漏えいしていた。うち495件はAPIキーやID・パスワードなどの認証情報を含んでいる。"
+    },
+    {
+      "id": "itmedia:4b7bcf74",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Spotify、従業員の約5％に当たる400人を削減へ　好業績の中で組織再編",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/",
+      "publishedAt": "2026-12-10T02:11:09.000Z",
+      "excerpt": "Spotifyは、従業員の約5％に当たる約400人の削減と経営体制の刷新を発表した。業績は好調ながら、長期戦略と日常業務の組織を分けて意思決定の迅速化を図る。オランダ拠点の閉鎖やドイツのエンジニアリング部門縮小も提案しており、一部地域では2027年にさらに約250人に影響が及ぶ可能性がある。"
+    },
+    {
+      "id": "itmedia:4b7bcb94",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "国税庁のサイトが停止中　「e-Taxホームページ」も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
+      "publishedAt": "2026-12-10T01:49:24.000Z",
+      "excerpt": "「ただいま、国税庁ホームページを表示することができません。しばらくお待ちください」"
+    },
+    {
+      "id": "itmedia:4b7bcef8",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「シャドバWB」AIプレイ禁止　「自作AIで1位」が物議　オンライン大会は「継続可否含め検討」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003894/",
+      "publishedAt": "2026-12-10T01:29:08.000Z",
+      "excerpt": "ランキングを競う対戦モード「ランクマッチ」の複数のクラスで1位を獲得したとSNSで主張するユーザーが現れ、AIの使用を認めたことなどを受け、対戦や大会での公平性を確保するため対応を決めた。"
+    },
+    {
+      "id": "itmedia:4b7bced9",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Kodak、AI時代にマイクロフィルム復活　サイバー攻撃対策の需要受け製造再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
+      "publishedAt": "2026-12-10T01:24:14.000Z",
+      "excerpt": "Eastman Kodakは、マイクロフィルムの製造再開を発表した。サイバー攻撃やデータ損失への対策としてデジタルとアナログの併用需要が高まる中、2027年から8製品を世界展開する。所定の保存基準で500年の長期保存が可能としており、政府機関や大学、図書館などでの利用を見込む。"
+    },
+    {
+      "id": "itmedia:4b7bce9b",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額　辞任時に約1億8900万ドル相当の株式報酬が失効",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003891/",
+      "publishedAt": "2026-12-10T00:37:41.000Z",
+      "excerpt": "NVIDIAは、SECへの提出書類でジェンスン・フアンCEOの基本給を年1ドルに引き下げ、2028会計年度末まで現金インセンティブや新規の株式報酬を付与しないことを明らかにした。11月の辞任に伴い約1億8900万ドル相当の未確定株式報酬が失効したほか、幹部4人への引き留め用RSU付与も決めた。"
+    },
+    {
+      "id": "itmedia:4b7bcbb3",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "publishedAt": "2026-12-10T00:05:07.000Z",
+      "excerpt": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。"
+    },
+    {
+      "id": "itmedia:4b7bce7c",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Google、量子コンピュータ初の商用契約をMITと締結　2028年に稼働へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003890/",
+      "publishedAt": "2026-12-10T00:02:37.000Z",
+      "excerpt": "Googleは、MITと量子コンピュータのオンプレミス提供に関する複数年の商用契約を結んだと発表した。Google Quantum AI初の商用オンプレミス契約で、2027年に設置を始め、2028年の稼働を目指す。MITが新設する量子システム研究所に専用機を配備し、創薬や材料科学、誤り耐性技術などの研究に活用する。"
+    },
+    {
+      "id": "itmedia:4b7bcbd2",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "ヤマダ、リフォーム顧客情報最大約100万件漏えいか　氏名や住所、図面、見積もりなど",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003889/",
+      "publishedAt": "2026-12-09T23:48:03.000Z",
+      "excerpt": "持ち出された可能性があるのは、氏名、住所、電話番号、メールアドレス、リフォーム見積データ、写真、図面などリフォーム見積作成資料。"
+    },
+    {
+      "id": "itmedia:cc39351b",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "publishedAt": "2026-12-09T21:50:24.000Z",
+      "excerpt": "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。発見から影響調査、暫定防御策の開発・検証まで米OpenAIのAIモデルやCodexが活用された。"
+    },
+    {
+      "id": "publickey:d74c048d",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+      "publishedAt": "2026-12-09T15:50:49.000Z",
+      "excerpt": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond」を発表しました。 同社アナリストのManjunath Bhat氏は「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築されている。そう……"
+    },
+    {
+      "id": "itmedia:cc39389e",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "全国の空港で手荷物・搭乗ゲートに障害　ANAのシステムに不具合【復旧】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
+      "publishedAt": "2026-12-09T10:22:16.000Z",
+      "excerpt": "全日本空輸（ANA）の旅客システムに不具合が発生した。空港の手荷物受託システムや搭乗口の改札機などで応答が遅くなり、国内線31便が遅延し、2便が欠航した。障害は収束傾向にあるが、具体的な復旧時期は未定という。"
+    },
+    {
+      "id": "itmedia:cc3938fb",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "英国、16歳未満のSNS利用禁止へ　2027年5月から　違反企業には罰金最大37億円",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
+      "publishedAt": "2026-12-09T09:06:39.000Z",
+      "excerpt": "英政府が2027年5月26日から16歳未満のSNS利用を禁止し、違反したプラットフォームには最大1800万ポンド（約37億6000万円）または全世界の収益の10％相当の罰金が科せられる。"
+    },
+    {
+      "id": "itmedia:cc393803",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
+      "publishedAt": "2026-12-09T07:22:50.000Z",
+      "excerpt": "10日に事前購入した客には「お持ち帰りポップコーン」をプレゼントする。"
+    },
+    {
+      "id": "itmedia:cc39353a",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+      "publishedAt": "2026-12-09T06:56:01.000Z",
+      "excerpt": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。"
+    },
+    {
+      "id": "itmedia:cc38adf7",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "publishedAt": "2026-12-09T03:00:00.000Z",
+      "excerpt": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
+    },
+    {
+      "id": "itmedia:cc39251f",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "publishedAt": "2026-12-09T03:00:00.000Z",
+      "excerpt": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
+    },
+    {
+      "id": "publickey:742d635b",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
+      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+      "publishedAt": "2026-12-08T15:04:14.000Z",
+      "excerpt": "SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open sourcing PG Proxy, Datadog’s PostgreSQL proxy. PG Proxy brings connection pooling and load balancing together with hooks for custom authenti……"
+    },
+    {
+      "id": "publickey:372fe525",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "publishedAt": "2026-12-07T15:16:33.000Z",
+      "excerpt": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIのAIエージェントに対してSalesforceがリアルタイムな顧客コンテキストの情報を提供し、ビジネスワークフローの実行を可能にするなど、人間がSalesforceの画面を開かずにAIエージェントから顧客の動向を聞いたり、見積もり作成などの作……"
+    },
+    {
+      "id": "publickey:267deffd",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+      "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+      "publishedAt": "2026-12-07T15:14:26.000Z",
+      "excerpt": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました。 @KubeVirt has officially graduated from CNCF. Ten years after bridging virtual machines and containers, the project no……"
+    },
+    {
+      "id": "publickey:922388da",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+      "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+      "publishedAt": "2026-12-06T16:01:51.000Z",
+      "excerpt": "HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windows版とLinux版はアーリーアクセス版として提供が開始されました。 Meet Rex, now publicly available. Make any machine in the world feel like localhost. ……"
+    },
+    {
+      "id": "publickey:7be23cc4",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "publishedAt": "2026-12-06T15:58:21.000Z",
+      "excerpt": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティングやサーバサイドレンダリング（SSR）、静的サイト生成（SSG）など多数の機能を備えています。 Next.js 16.5では、Rust製のJavaScript/TypeScriptバンドラーであるTurbopackのコンパイルが大幅に高速化さ……"
+    },
+    {
+      "id": "publickey:9328ba82",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+      "publishedAt": "2026-12-03T15:34:06.000Z",
+      "excerpt": "Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now supports database branching. You and your agents can test migrations on real data without touching prod https://t.co/t……"
+    },
+    {
+      "id": "publickey:f5b17468",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+      "publishedAt": "2026-12-03T15:29:28.000Z",
+      "excerpt": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表、Anthropicに関する発表） AI Factoriesは顧客のデータセンターにAI基盤を構築する AWS AI Factoriesは1年前に発表されたサービスです。顧客のデータセンター内にAWSがAWS TrainiumプロセッサやN……"
+    },
+    {
+      "id": "publickey:9c291dd3",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "publishedAt": "2026-12-02T15:55:58.000Z",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCEOがゲストとして登場し、AWS CEOのマット・ガーマン氏と共にAWSとOpenAIの協業について発表しました。 写真左から、OpenAI CEO サム・アルトマン氏とAWS CEO マット・ガーマン氏 AWSとOpenAIが協力してFDE……"
+    },
+    {
+      "id": "publickey:b82077f",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "publishedAt": "2026-12-02T15:53:35.000Z",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for agents」のプレビュー公開を発表しました。 AIエージェントを把握し管理する手段がない 企業内でAIエージェントの導入が進むにつれて、AIエージェントがもたらすセキュリティリスクにも警戒が必要になります。 ところが現在、どのようなAI……"
+    },
+    {
+      "id": "publickey:12707664",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "publishedAt": "2026-12-01T20:43:56.000Z",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェント向けにAmazonが独自開発した推論モデル「Amazon Ergo」を発表しました。 Amazon Ergoはオープンウェイトモデルとして公開されており、Hugging Faceから無料でダウンロードし、利用することが可能となっています……"
+    },
+    {
+      "id": "publickey:79e667c6",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+      "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+      "publishedAt": "2026-12-01T20:39:36.000Z",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garman氏は、DuckDBをAWSの次世代データ分析基盤と位置づけ、DuckDB SQLをAIエージェント次代に向けたAWS共通のクエリ言語にしようとしているとしました。 「DuckDB is essential. So, We conside……"
+    },
+    {
+      "id": "publickey:8bb33422",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+      "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+      "publishedAt": "2026-12-01T20:36:35.000Z",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共同創業者 Hannes Mühleisen氏は、数十から数千ものDuckDBによる大規模分散処理によりペタバイト級の大容量データの分析にも対応する「Duck Scales」を発表しました。 DuckDBはシングルバイナリで実現される高速なデ……"
+    },
+    {
+      "id": "publickey:bd1c5a93",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+      "publishedAt": "2026-12-01T06:09:38.000Z",
+      "excerpt": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する「Project C2」（Project Code Confidence）を発表しました。 最先端のAIエージェントは、これまで人間では見逃してしまっていたようなコードのバグを発見する高い能力を備えるようになりました。 しかし、特に分散環境……"
+    },
+    {
+      "id": "publickey:d008a0b",
+      "sourceId": "publickey",
+      "sourceName": "Publickey",
+      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+      "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+      "publishedAt": "2026-11-30T15:38:48.000Z",
+      "excerpt": "Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。 これらは企業向けAIエージェントとして以前から提供されている「AWS Quick」の新機能として提供されるものです。 AIエージェントと人間がOffice上で協力 下記はAWS Quickの新しい紹介動画の画面キャプチャです。 Qu……"
+    }
+  ]
+}
