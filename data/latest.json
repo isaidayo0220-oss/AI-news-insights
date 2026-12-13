@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:51:09.610Z",
+  "generatedAt": "2026-12-13T09:00:20.038Z",
   "sources": [
     {
       "id": "itmedia",
@@ -19,12 +19,253 @@
   ],
   "articleCount": 95,
   "aiSummary": {
-    "available": false,
-    "overview": "",
-    "highlights": [],
-    "error": "Gemini APIエラー: HTTP 503"
+    "available": true,
+    "overview": "本日のIT・テクノロジー分野では、OpenAIによる次世代最上位AI「GPT-6.3 Astra」の発表やAnthropicのAI研究自動化に関するリスク評価引き上げなど、最先端AIの進化とガバナンスに関する話題が集中しました。また、Googleのデータ提供疑惑やAI関連スタートアップの買収問題、セキュリティインセンティブに関わる大手企業のトラブルなど、業界全体に広範な影響を及ぼす重要ニュースが多く見られます。全体として、AI技術の実用化加速とそれに伴う安全性・権利の議論が主軸となっています。",
+    "highlights": [
+      {
+        "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+        "reason": "音声や動画の直接理解に加え、自律稼働モードや利用枠の拡大を実現した最上位モデルの登場であり、AI市場全体に大きなインパクトを与えるため。",
+        "articleId": "itmedia:28824972"
+      },
+      {
+        "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+        "reason": "AIによる再帰的自己改善（RSI）の脅威や研究自動化のリスク評価を引き上げたことで、今後のAI開発の安全性や規制議論に多大な影響を及ぼすため。",
+        "articleId": "itmedia:170552bc",
+        "analysis": {
+          "summary": "AnthropicがAI研究自動化のリスク評価を引き上げ、事前学習の延期を発表しました。背景には、再帰的自己改善（RSI）による2028年末までのAI能力の急加速予測があります。AI開発の安全性とガバナンスの重要性が一段と高まっています。",
+          "keyPoints": [
+            "AnthropicがAI研究自動化のリスク評価を「低」から「不確実」へ引き上げ",
+            "次期最先端モデルの事前学習を1月まで延期",
+            "再帰的自己改善（RSI）により2028年末までにAI能力が急加速するとの予測を公開"
+          ],
+          "keywords": [
+            "Anthropic",
+            "再帰的自己改善",
+            "AI研究自動化",
+            "リスク評価",
+            "事前学習延期"
+          ],
+          "category": "AI",
+          "importanceStars": 5,
+          "importanceReason": "最先端AI企業が自社の開発スピードを自主規制し、RSIによる能力急加速のリスクを公式に認めたことは業界全体に大きな影響を与えるため。",
+          "consultantPoints": [
+            "自社のAI活用および開発ロードマップにおける安全保障プロトコルの見直し",
+            "AIの自律的進化（RSI）を前提としたリスク管理体制の構築",
+            "開発競争の遅れリスクと安全性確保のバランス最適化"
+          ],
+          "issue": "AIの再帰的自己改善（RSI）による能力の急加速がいかに予測され、開発企業および社会はそれにどう備えるべきか。",
+          "hypotheses": [
+            "他社のAI開発企業も追随して安全性の見直しや開発の一時停止・延期を行う可能性が高い",
+            "AI安全保障に関する規制当局による国際的なガイドライン策定が前倒しされる",
+            "企業のAI導入において、モデルのブラックボックス化や自律性に対する監査要件が厳格化する"
+          ],
+          "businessImpact": {
+            "company": "AI開発のスピード感と安全ガバナンスの両立が強く求められ、開発コストやプロセスに影響が出る。",
+            "consumer": "過度なリスクを抑えた信頼性の高いAIサービスが提供される一方、最新機能の実装が一時的に遅れる可能性がある。",
+            "market": "AIの進化スピードに対する過度な楽観論が修正され、安全性技術やガバナンス関連市場への投資が加速する。",
+            "economy": "AIの急激な自律進化に伴う労働市場や産業構造へのインパクトを見据え、中長期的なリスキリングや政策議論が活発化する。"
+          },
+          "actions": [
+            "Anthropicが公開した経済モデルの分析およびRSIに関する論文の詳細確認",
+            "主要AIベンダーの安全性評価基準（ASLなど）の最新動向の調査",
+            "自社におけるAIガバナンス方針とリスク管理体制の現状確認"
+          ],
+          "readingNotes": {
+            "learning": "トップランナーであるAnthropic自身がAI研究の自動化とRSIのリスクを重く見て事前学習を延期したという事実。",
+            "insight": "AIの進化は人間のコントロールを離れるリスク（RSI）のフェーズに入りつつあり、技術競争から安全保障へのシフトが起きていること。",
+            "tomorrow": "自社のAI活用プロジェクトにおけるリスク評価基準を確認し、安全・倫理面のガイドラインに抵触しないか点検する。"
+          }
+        }
+      },
+      {
+        "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？　初報から3週間後の初会見で語ったこと",
+        "reason": "大規模な顧客情報漏えい問題を起こした主要金融機関による初の記者会見であり、業界全体のセキュリティ管理体制への信頼に直結するため。",
+        "articleId": "itmedia:39ff42b3",
+        "analysis": {
+          "summary": "楽天証券がテスト環境への不正アクセスによる顧客情報漏えい問題を受け、初報から3週間以上経過して初の記者会見を開催した。原因はテスト環境への本番データの混入であり、お詫び金2000円の対応などを発表している。経営陣が公の場で詳細な経緯や原因、今後の対策について説明を行った。",
+          "keyPoints": [
+            "楽天証券がテスト環境への不正アクセスと顧客情報漏えいに関して初の記者会見を実施",
+            "初報から3週間以上経過してからの会見となり、情報発信の遅さが課題として浮上",
+            "原因としてテスト環境に本来存在してはならない本番データが置かれていたことが判明"
+          ],
+          "keywords": [
+            "楽天証券",
+            "情報漏えい",
+            "テスト環境",
+            "本番データ",
+            "記者会見"
+          ],
+          "category": "金融",
+          "importanceStars": 4,
+          "importanceReason": "金融機関における厳格なセキュリティ管理とインシデント発生時のステークホルダーへの情報開示のあり方に大きな示唆を与えるため。",
+          "consultantPoints": [
+            "自社の開発・テスト環境における本番データの混入リスクに対する全社的な監査体制の構築",
+            "セキュリティインシデント発生時の迅速な情報開示とステークホルダーコミュニケーションのプロセス見直し",
+            "デジタル化が進む金融サービスにおける信頼回復とブランド価値維持のためのガバナンス強化"
+          ],
+          "issue": "厳格な情報管理が求められる金融機関において、テスト環境への本番データ混入と初動対応の遅れが及ぼすブランド・信頼失墜のリスクをいかに最小化するか。",
+          "hypotheses": [
+            "金融庁等による業務改善命令やセキュリティ体制の厳格な監査・報告義務付けが行われる可能性がある",
+            "業界全体でテスト環境におけるデータマスキングやアクセス権限管理の標準化が進む",
+            "顧客の他社流出を防ぐため、ポイント付与やお詫び金以上の実質的なセキュリティ補償や優遇策が追加される可能性がある"
+          ],
+          "businessImpact": {
+            "company": "ブランドイメージの低下、信頼回復に向けたコスト増、システム・ガバナンスの抜本的見直しが求められる。",
+            "consumer": "自身の情報が漏えいした不安感から他社証券口座への乗り換えや、証券会社に対するセキュリティ意識の向上が見られる。",
+            "market": "金融業界全体でテスト環境のセキュリティ基準やデータガバナンスに対する規制・監査の目が一段と厳しくなる。",
+            "economy": "金融インフラのデジタル化に対する信頼性が揺らぐことで、FinTech全体の普及スピードに一時的な心理的ブレーキがかかる可能性がある。"
+          },
+          "actions": [
+            "自社のテスト環境におけるデータ管理ポリシーとアクセスログの監査状況を確認する",
+            "金融業界における過去のセキュリティインシデントとそれに対する行政処分の事例を調査する",
+            "インシデント発生時の広報・プレスリリース発出に関する社内エスカレーションフローを見直す"
+          ],
+          "readingNotes": {
+            "learning": "テスト環境への本番データ混入という初歩的かつ重大なヒューマン・システムエラーが、企業の信頼を大きく損なうこと。",
+            "insight": "インシデント発生後の「初報から会見までの期間の長さ」が、企業の誠実さや危機管理能力の評価を大きく左右する要因になるということ。",
+            "tomorrow": "自組織の開発・テストフェーズにおけるデータ取り扱いのルールと、万が一の事態を想定したコミュニケーション体制を点検する。"
+          }
+        }
+      },
+      {
+        "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
+        "reason": "日本の国家プロジェクトで育成されたAIスタートアップが海外企業に買収された事例を通じ、国の技術支援と知財・成果の流出防止に関する重要な課題を浮き彫りにしているため。",
+        "articleId": "itmedia:39ff41da",
+        "analysis": {
+          "summary": "米ElevenLabsによるKotoba Technologiesの買収を受け、国のAI開発支援「GENIAC」採択事業者が海外企業に買収された際の成果物取扱についてNEDOの見解を報じる記事。国費で育成したスタートアップの海外流出における経済安全保障上の課題が浮き彫りになっている。公的資金の投入と技術・知見の海外流出防止のバランスをどう取るかが問われている。",
+          "keyPoints": [
+            "米ElevenLabsがGENIAC採択企業のKotoba Technologiesを買収",
+            "国費によるAI開発支援の成果が海外企業に渡る事態が発生",
+            "NEDO等の支援機関における成果物の取り扱いやルール整備の有無が焦点に"
+          ],
+          "keywords": [
+            "GENIAC",
+            "NEDO",
+            "Kotoba Technologies",
+            "ElevenLabs",
+            "経済安全保障"
+          ],
+          "category": "AI",
+          "importanceStars": 5,
+          "importanceReason": "国費で育成した先端AI技術の海外流出問題は、日本の国家競争力および経済安全保障に直結する極めて重大な課題であるため。",
+          "consultantPoints": [
+            "国から補助金や助成金を受給する際のM&Aや資本政策に関する契約上の縛りとExit戦略の再設計",
+            "先端技術企業における国内資本維持とグローバル展開のバランス戦略",
+            "政府系ファンドや公的支援機関における投資リターンと国益保護の両立メカニズムの構築"
+          ],
+          "issue": "国費を投じた先端AI技術の海外流出を防ぎつつ、スタートアップの成長とグローバル展開をいかに両立させるか。",
+          "hypotheses": [
+            "経済安全保障上の観点から、経済産業省やNEDOは今後補助金交付要件に海外企業への売却制限や国内での知財保持義務を厳格化する可能性がある。",
+            "日本のAIスタートアップは、海外からの巨額買収圧力が高まる一方で、国内の資金調達環境の限界からM&Aを選択せざるを得ないジレンマに直面し続ける。",
+            "技術の流出を防ぐための過度な規制が導入された場合、日本のAIスタートアップエコシステム全体の魅力低下や投資縮小を招くリスクがある。"
+          ],
+          "businessImpact": {
+            "company": "国費を活用するスタートアップは、将来的なM&Aや海外展開における法的・政治的リスクが急増する。",
+            "consumer": "",
+            "market": "",
+            "economy": "国富を生み出す先端技術の海外流出により、中長期的な日本の産業競争力やイノベーションの果実が損なわれる恐れがある。"
+          },
+          "actions": [
+            "GENIACをはじめとする政府のAI関連開発支援事業の採択要件と契約条項の詳細を調べる",
+            "過去に国費投入された先端技術企業の海外買収事例と政府の対応実績を調査する",
+            "経済安全保障推進法における特定重要技術の指定動向とスタートアップ規制への影響を確認する"
+          ],
+          "readingNotes": {
+            "learning": "国費による技術支援とスタートアップのグローバルな資本政策・M&Aの間には深刻なコンフリクトが存在する事実。",
+            "insight": "技術の「育成」だけでなく「国内での定着と活用」を担保する制度設計が、日本の国家戦略において圧倒的に不足していることへの気づき。",
+            "tomorrow": "自社やクライアントが政府系補助金を活用する際の、知的財産権の帰属および出口戦略に関するリスク評価の視点を業務に取り入れる。"
+          }
+        }
+      },
+      {
+        "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+        "reason": "大手テック企業によるAIサプライチェーンの管理責任や地政学的リスクが表面化した重要なトピックであるため。",
+        "articleId": "gigazine:953fc232"
+      }
+    ]
   },
   "articles": [
+    {
+      "id": "gigazine:5c955dde",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
+      "url": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/",
+      "publishedAt": "2026-12-13T08:24:00.000Z",
+      "excerpt": "2026年12月13日(日)に阪神競馬場で開催されたGⅠ・第78回阪神ジュベナイルフィリーズ(JF)を1枠1番・ジーティーマイカが制しました。調教師の前川恭子師はJRA初の女性調教師であり、「JRAの女性調教師として初のGⅠの制覇」の達成となりました。また、鞍上の松山弘平騎手にとってはJRA通算1500勝の区切りにもなりました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:953fc232",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+      "url": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+      "publishedAt": "2026-12-13T06:00:00.000Z",
+      "excerpt": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。 続きを読む..."
+    },
+    {
+      "id": "gigazine:b1723e9c",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能",
+      "url": "https://gigazine.net/news/20261213-stalwart/",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "excerpt": "オンプレミス版Microsoft Exchangeのサポート状況やクラウド移行への懸念から代替サーバーを探す際、既存のOutlookや共有予定表などの業務環境の維持が壁になります。そこでメール・予定・連絡先・ファイル共有を統合し、無料でExchangeの代替として使え、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVにも対応してセルフホストできるメールサーバーが「Stalwart」です。 続きを読む..."
+    },
+    {
+      "id": "gigazine:9de015b5",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果",
+      "url": "https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia/",
+      "publishedAt": "2026-12-13T01:00:00.000Z",
+      "excerpt": "自転車移動は日常的に無理なく行える運動のひとつであり、「健康のためにバスや電車ではなく自転車で通勤・通学している」という人もいるはず。約48万人の被験者を13年間追跡した研究では、「自転車に乗って移動する人は認知症になる可能性が低い」という結果が示されています。 続きを読む..."
+    },
+    {
+      "id": "gigazine:7b56ee9d",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "パートナーの体臭を好む人は性的な満足度も高い",
+      "url": "https://gigazine.net/news/20261213-body-odor-sexual-intimacy/",
+      "publishedAt": "2026-12-12T23:00:00.000Z",
+      "excerpt": "恋愛関係にあるパートナーのうち相手の体臭を好む人は、匂いで性的興奮を覚えて性的な満足度も高くなる傾向にあることが分かりました。 続きを読む..."
+    },
+    {
+      "id": "itmedia:170552bc",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "publishedAt": "2026-12-12T22:57:07.000Z",
+      "excerpt": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。"
+    },
+    {
+      "id": "itmedia:39ff3b31",
+      "sourceId": "itmedia",
+      "sourceName": "ITmedia NEWS",
+      "title": "Premiereのカラーモードに込められたカラリストの矜持　プロダクト マネージャーに聞く、直感的グレーディングとは",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+      "publishedAt": "2026-12-12T14:58:14.000Z",
+      "excerpt": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。"
+    },
+    {
+      "id": "gigazine:db953e76",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+      "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+      "publishedAt": "2026-12-12T14:50:00.000Z",
+      "excerpt": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。 続きを読む..."
+    },
+    {
+      "id": "gigazine:a842b96e",
+      "sourceId": "gigazine",
+      "sourceName": "GIGAZINE",
+      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+      "url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
+      "publishedAt": "2026-12-12T11:30:00.000Z",
+      "excerpt": "Ankerは3種類の主要プラグを搭載して世界各国のプラグ形状に変換が可能なユニバーサルチャージャー「Anker Nano Universal Charger(4-in-1, 100W, Display)」を2026年11月24日に発売しました。コンパクトに持ち運び可能＆ディスプレイ付きでリアルタイムの情報を確認可能な海外旅行や出張に最適なアイテムになっているとのことなので、編集部に届いたものをさっそく使用してみました。 続きを読む..."
+    },
     {
       "id": "gigazine:e1fa3b55",
       "sourceId": "gigazine",
@@ -215,15 +456,6 @@
       "excerpt": "YouTubeは動画共有サイトですが、本好きの集う場にもなっていて「BookTube」のようなコミュニティが形成されています。こうしたファンダムを手軽に探索できるように、YouTubeが書籍専用ページを新設したことを発表しました。オーディオブック事業にも参入し、Amazon Audibleなどと戦っていくことになります。 続きを読む..."
     },
     {
-      "id": "itmedia:39ff3b31",
-      "sourceId": "itmedia",
-      "sourceName": "ITmedia NEWS",
-      "title": "プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
-      "publishedAt": "2026-12-11T06:29:01.000Z",
-      "excerpt": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。"
-    },
-    {
       "id": "gigazine:6b0ede2c",
       "sourceId": "gigazine",
       "sourceName": "GIGAZINE",
@@ -296,24 +528,6 @@
       "excerpt": "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。"
     },
     {
-      "id": "gigazine:891bc19",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
-      "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
-      "publishedAt": "2026-12-11T03:54:00.000Z",
-      "excerpt": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適用した初のモデルで、「オーディオモデルの新たな時代を切り開く」とアピールされています。 続きを読む..."
-    },
-    {
-      "id": "gigazine:bb8746d1",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "iPhoneをローンで購入できる「Managed Financing」をAppleが発表、滞納するとアプリがブロックされることも",
-      "url": "https://gigazine.net/news/20261211-iphone-managed-financing/",
-      "publishedAt": "2026-12-11T03:36:00.000Z",
-      "excerpt": "Appleが一部地域向けに、金融機関のローンを利用してiPhoneを購入できるようにする「Managed Financing」を発表しました。まずは南アフリカ向けに提供されます。 続きを読む..."
-    },
-    {
       "id": "itmedia:39ff3ab5",
       "sourceId": "itmedia",
       "sourceName": "ITmedia NEWS",
@@ -323,15 +537,6 @@
       "excerpt": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
     },
     {
-      "id": "gigazine:69bb90cc",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "画像・動画・テキスト・音声をすべてコードで生成して1つのSVGファイルにまとめられるAI「Qwen-SVG」をAlibabaが発表",
-      "url": "https://gigazine.net/news/20261211-qwen-svg/",
-      "publishedAt": "2026-12-11T03:17:00.000Z",
-      "excerpt": "中国のAlibabaのAI開発チームであるQwenチームが、画像や動画、テキスト、音声をすべてコードとして生成するAI「Qwen-SVG」を発表しました。Qwen-SVGは異なる種類のメディアを1つのSVGファイルにまとめることが可能で、生成後もコードを書き換えることで個々の構成要素を編集できます。 続きを読む..."
-    },
-    {
       "id": "itmedia:39ff2793",
       "sourceId": "itmedia",
       "sourceName": "ITmedia NEWS",
@@ -339,33 +544,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
       "publishedAt": "2026-12-11T03:00:00.000Z",
       "excerpt": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
-    },
-    {
-      "id": "gigazine:f554cced",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し",
-      "url": "https://gigazine.net/news/20261211-cloudflare-1111-withdrawal-from-belgium/",
-      "publishedAt": "2026-12-11T02:58:00.000Z",
-      "excerpt": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」を、2027年1月2日付けでベルギーから撤退させることを表明しました。この決定は、スポーツ専門の配信サービス・DAZNやThe 12th Playerの訴えを受けて裁判所が出した、海賊版サイトへのアクセスのブロック命令を受けてのものです。 続きを読む..."
-    },
-    {
-      "id": "gigazine:c8f2d367",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "トイレのウイルスはわずか24時間で寝室・リビング・キッチンにまで広がることが実験で判明",
-      "url": "https://gigazine.net/news/20261211-viruses-easily-bathroom-household-areas/",
-      "publishedAt": "2026-12-11T02:50:00.000Z",
-      "excerpt": "家庭内のトイレに付着したウイルスはわずか24時間で寝室の枕やリビングのテレビのリモコン、キッチンの冷蔵庫の取っ手などにまで広がることが、アリゾナ大学などの研究チームによる実験で明らかになりました。 続きを読む..."
-    },
-    {
-      "id": "gigazine:853c61ed",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
-      "url": "https://gigazine.net/news/20261211-alphafold-kinome/",
-      "publishedAt": "2026-12-11T02:42:00.000Z",
-      "excerpt": "現地時間の2026年12月10日、AI研究開発組織であるGoogle DeepMindが、キナーゼがタンパク質のオンオフを切り替えて細胞の意思決定を調整する仕組みを予測し、疾患の理解を深めるのに役立つAI「AlphaFold Kinome」を発表しました。 続きを読む..."
     },
     {
       "id": "itmedia:4b7c296d",
@@ -384,15 +562,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
       "publishedAt": "2026-12-11T02:20:16.000Z",
       "excerpt": "飼い猫の検査費に不満を抱いた母子が2023年9月にグーグルマップへ投稿した口コミを巡る訴訟で、大阪地裁は慰謝料計70万円に加え、投稿者特定の調査費用約60万円の全額を損害と認めた。"
-    },
-    {
-      "id": "gigazine:759f6387",
-      "sourceId": "gigazine",
-      "sourceName": "GIGAZINE",
-      "title": "Googleのエンジニアが「AI開発の無謀なペース」を理由に同社を退職",
-      "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
-      "publishedAt": "2026-12-11T02:20:00.000Z",
-      "excerpt": "Googleで14年間にわたってエンジニアとして働いてきたというジェフ・クリングナー氏が、AIの安全性に関する懸念から同社を退職したことを明らかにしました。 続きを読む..."
     },
     {
       "id": "itmedia:39ff3751",
@@ -735,15 +904,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
       "publishedAt": "2026-12-09T06:56:01.000Z",
       "excerpt": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。"
-    },
-    {
-      "id": "itmedia:cc38adf7",
-      "sourceId": "itmedia",
-      "sourceName": "ITmedia NEWS",
-      "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-      "publishedAt": "2026-12-09T03:00:00.000Z",
-      "excerpt": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
     },
     {
       "id": "itmedia:cc39251f",
